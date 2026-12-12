@@ -28,6 +28,7 @@ void solve() {
     if (moves == self) {
         if (moves % 2 == 0) {
             cout << "Tresno\n";
+            // desevre
         } else {
             cout << "Fausta\n";
         }

@@ -14,9 +14,8 @@ using namespace std;
 pair<vector<double>, double> solve_spl(vector<vector<double>> a, vector<double> b) {
 
 	double det = 1;
-
 	for (int i = 0; i < 4; ++i) {
-
+		
 		if (a[i][i] == 0) {
 			// try find replacement.
 			for (int j = i + 1; j < 4; ++j) {
